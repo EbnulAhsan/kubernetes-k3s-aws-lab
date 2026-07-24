@@ -1,0 +1,27 @@
+# Private keys
+*.pem
+*.key
+*.ppk
+
+# Environment files
+.env
+.env.*
+
+# Kubernetes credentials
+kubeconfig
+.kube/
+
+# AWS credentials
+.aws/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log

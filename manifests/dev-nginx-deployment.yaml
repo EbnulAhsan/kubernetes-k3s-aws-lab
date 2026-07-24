@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: dev-nginx-deployment
+  namespace: dev-env
+  labels:
+    app: dev-nginx
+    environment: development
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: dev-nginx
+  template:
+    metadata:
+      labels:
+        app: dev-nginx
+        environment: development
+    spec:
+      containers:
+        - name: nginx-container
+          image: nginx:1.27-alpine
+          ports:
+            - name: http
+              containerPort: 80
+              protocol: TCP
