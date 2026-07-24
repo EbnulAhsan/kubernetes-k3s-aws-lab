@@ -349,7 +349,6 @@ All execution evidence is available in the [`./screenshots`](./screenshots) dire
 <div align="center">
 
 
-### 🚀 By  Md Ebnul Ahsan
 
 ⭐ **If you found this useful, consider giving it a star!** ⭐
 
